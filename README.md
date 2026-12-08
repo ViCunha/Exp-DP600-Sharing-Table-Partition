@@ -382,3 +382,5 @@ Both Delta datasets should be accessible from the second Lakehouse using OneLake
 - OneLake shortcuts can be used to share Delta datasets and Delta tables across Lakehouses.
 
 # Reference
+
+- [Referencing data to a Lakehouse using shortcuts - Microsoft Fabric | Microsoft Learn](https://learn.microsoft.com/fabric/data-engineering/lakehouse-shortcuts)
